@@ -90,7 +90,7 @@
 
 <script>
 const TEXT = "I LOVE YOU ";
-const NAME_MSG = "I love you Shreya";
+const NAME_MSG = "I love you ";
 const ROWS = 26, COLS = 69;
 const heartEl = document.getElementById("heart");
 const msgEl = document.getElementById("msg");
